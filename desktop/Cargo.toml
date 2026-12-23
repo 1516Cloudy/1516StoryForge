@@ -1,0 +1,23 @@
+[package]
+name = "storyforge-desktop"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "1516短剧工厂桌面版"
+default-run = "storyforge-desktop"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+storyforge = { path = ".." }
+tauri = { version = "2", features = [] }
+tauri-plugin-single-instance = "2"
+tokio = { version = "1", features = ["full"] }
+axum = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

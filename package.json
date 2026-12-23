@@ -1,0 +1,14 @@
+{
+  "name": "storyforge-desktop-build",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Build tools only; the installed 1516StoryForge app runs entirely in Rust and the system WebView.",
+  "scripts": {
+    "desktop:dev": "cd desktop && tauri dev",
+    "desktop:build": "cd desktop && tauri build",
+    "desktop:icon": "tauri icon desktop/icons/app.png --output desktop/icons"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.12.4"
+  }
+}
